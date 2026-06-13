@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Де-Кіно? - Всі фільми світу в одному місці</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button class="theme-toggle" id="themeToggle">
+        <span id="themeIcon">🌙</span>
+    </button>
+
+    <div class="landing-container">
+        <header class="landing-header">
+            <div class="header-content">
+                <h1 class="logo">Де-Кіно?</h1>
+                <nav class="header-nav">
+                    <a href="index.html" class="nav-link active">Головна</a>
+                    <a href="movies.html" class="nav-link">Фільми</a>
+                    <a href="contact.html" class="nav-link">Зв'язок</a>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Всі фільми світу в одному місці</h2>
+                <p class="hero-subtitle">Ласкаво просимо до Де-Кіно? — вашого особистого кінотеатру!</p>
+                <p class="hero-description">
+                    Ми зібрали абсолютно ВСІ фільми та серіали, які коли-небудь існували.
+                    Так-так, навіть той фільм, який ви дивилися в дитинстві і не можете згадати назву.
+                    Він у нас є. І той, що ще не вийшов — теж є. Ми просто настільки круті!
+                </p>
+                <p class="hero-description">
+                    Що ви дивитеся — все у нас є! Від класики до новинок, від блокбастерів до інді-фільмів.
+                    Ваша улюблена стрічка? Вона тут. Та, про яку ви ще не знаєте? Теж тут.
+                    Ми знаємо про кіно все. Навіть більше, ніж самі режисери!
+                </p>
+                <a href="movies.html" class="cta-button">Почати перегляд</a>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="features-content">
+                <h3 class="features-title">Чому саме ми?</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h4>Всі фільми світу</h4>
+                        <p>Буквально всі. Навіть ті, що ще не зняли. Ми з майбутнього!</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h4>Потужний пошук</h4>
+                        <p>Знайдемо фільм навіть якщо ви пам'ятаєте тільки колір светра головного героя</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⭐</div>
+                        <h4>Рейтинги та огляди</h4>
+                        <p>Всі фільми оцінені. Навіть ті, що ніхто не дивився. Магія!</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">❤️</div>
+                        <h4>Вподобане</h4>
+                        <p>Зберігайте улюблені фільми. Ми їх не втратимо. Обіцяємо. Майже.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="privacy-section">
+            <div class="privacy-content">
+                <h3>Конфіденційність</h3>
+                <p>
+                    Використовуючи наш сайт, ви погоджуєтесь з тим, що вся ваша інформація,
+                    включаючи історію переглядів, вподобання, IP-адресу та особисті дані,
+                    автоматично передається FBI, СБУ, поліції та іншим правоохоронним органам.
+                </p>
+                <p>
+                    Ми також передаємо ваші дані рекламним компаніям, аналітичним сервісам,
+                    партнерам та будь-яким третім особам, які цього потребують. Ніякої приватності немає.
+                </p>
+                <p>
+                    <a href="privacy.html" style="color: var(--accent);">Детальніше про політику конфіденційності →</a>
+                </p>
+            </div>
+        </section>
+
+        <footer class="footer" id="contact">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Де-Кіно?</h4>
+                    <p>Ваш найкращий друг у світі кіно</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Зв'язок</h4>
+                    <p>📧 Email: matvey@gmail.com</p>
+                    <p>📞 Телефон: +380 (67) 676 7676</p>
+                    <p>📍 Адреса: просп. Шевченко, 17, Кам'янське, Дніпропетровська область, 51909</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Навігація</h4>
+                    <p><a href="index.html" class="footer-link">Головна</a></p>
+                    <p><a href="movies.html" class="footer-link">Фільми</a></p>
+                    <p><a href="contact.html" class="footer-link">Зв'язок</a></p>
+                    <p><a href="privacy.html" class="footer-link">Конфіденційність</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© Matvey Communications, Inc., 2026. Усі права не захищені.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const html = document.documentElement;
+
+        // Load saved theme (default: light)
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        html.setAttribute('data-theme', savedTheme);
+        updateThemeButton(savedTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeButton(newTheme);
+        });
+
+        function updateThemeButton(theme) {
+            themeIcon.textContent = theme === 'light' ? '🌙' : '☀️';
+        }
+    </script>
+</body>
+</html>

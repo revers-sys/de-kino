@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Де-Кіно? - Каталог фільмів</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="age-modal" id="ageModal">
+        <div class="age-modal-content">
+            <div class="age-modal-icon">🔞</div>
+            <h2 class="age-modal-title">Підтвердження віку</h2>
+            <p class="age-modal-text">
+                Скільки вам років?<br>
+                Це визначить, який контент ви зможете переглядати на сайті.
+            </p>
+            <div class="age-buttons">
+                <button class="age-btn age-btn-yes" id="ageYesBtn">16+ років</button>
+                <button class="age-btn age-btn-no" id="ageNoBtn">Менше 16</button>
+            </div>
+        </div>
+    </div>
+
+    <button class="theme-toggle" id="themeToggle">
+        <span id="themeIcon">🌙</span>
+    </button>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h3>Категорії</h3>
+                <div class="filter-option active" id="topMoviesBtn">Топ фільмів</div>
+                <div class="filter-option" id="topTvBtn">Топ серіалів</div>
+                <div class="filter-option" id="animeBtn">Топ аніме</div>
+                <div class="filter-option" id="genresBtn">Жанри</div>
+                <div class="filter-option" id="favoritesBtn">❤ Вподобане</div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Рік випуску</h3>
+                <div class="year-input">
+                    <input type="number" id="yearFrom" placeholder="Від" min="1900" max="2026">
+                    <input type="number" id="yearTo" placeholder="До" min="1900" max="2026">
+                </div>
+                <button class="apply-year-btn" id="applyYearBtn">Застосувати</button>
+            </div>
+        </aside>
+
+        <div class="main-content">
+        <header class="header">
+            <div class="header-top">
+                <h1 class="logo">Де-Кіно?</h1>
+                <nav class="header-nav">
+                    <a href="index.html" class="nav-link">Головна</a>
+                    <a href="movies.html" class="nav-link active">Фільми</a>
+                    <a href="contact.html" class="nav-link">Зв'язок</a>
+                </nav>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Пошук фільмів та серіалів...">
+                <button id="searchBtn" class="btn">Шукати</button>
+            </div>
+        </header>
+
+        <div class="genres-filter" id="genresFilter">
+            <p class="filter-title">Оберіть жанр:</p>
+            <div class="genres-list" id="genresList"></div>
+            <div class="type-toggle">
+                <button class="type-btn active" id="movieTypeBtn">Фільми</button>
+                <button class="type-btn" id="tvTypeBtn">Серіали</button>
+                <button class="type-btn" id="animeTypeBtn">Аніме</button>
+            </div>
+        </div>
+
+        <div class="results-info" id="resultsInfo"></div>
+
+        <div class="movies-grid" id="moviesGrid"></div>
+
+        <div class="modal" id="modal">
+            <div class="modal-content">
+                <button class="modal-close" id="modalClose">×</button>
+                <div class="modal-body" id="modalBody"></div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Де-Кіно?</h4>
+                <p>Ваш найкращий друг у світі кіно</p>
+            </div>
+            <div class="footer-section">
+                <h4>Зв'язок</h4>
+                <p>📧 Email: matvey@gmail.com</p>
+                <p>📞 Телефон: +380 (67) 676 7676</p>
+                <p>📍 Адреса: просп. Шевченко, 17, Кам'янське, Дніпропетровська область, 51909</p>
+            </div>
+            <div class="footer-section">
+                <h4>Навігація</h4>
+                <p><a href="index.html" class="footer-link">Головна</a></p>
+                <p><a href="movies.html" class="footer-link">Фільми</a></p>
+                <p><a href="contact.html" class="footer-link">Зв'язок</a></p>
+                <p><a href="privacy.html" class="footer-link">Конфіденційність</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Matvey Communications, Inc., 2026. Усі права не захищені.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
